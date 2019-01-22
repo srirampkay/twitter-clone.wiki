@@ -16,10 +16,19 @@ Summary description
 Process text goes here
 
 ### Tools
-Tools text goes here
+Design: Sketch
+Dev: Visual Studio Code
+Programming: HTML, CSS
 
 ### Design
-Include design assets here
+Designed with Sketch.
+
+Web:
+https://drive.google.com/open?id=14aK_WSCN18zpNmDwYqEM3gyimcTa02-i
+
+Mobile:
+https://drive.google.com/open?id=1XJlcubMxOsCfN4THox09ZHS8w988OFzY
+
 
 ### Implementation
-Implementation text goes here
+Implementation documentation goes here
