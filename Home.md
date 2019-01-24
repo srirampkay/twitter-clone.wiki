@@ -24,11 +24,12 @@ Programming: HTML, CSS
 Designed with Sketch.
 
 Web:
-https://drive.google.com/open?id=14aK_WSCN18zpNmDwYqEM3gyimcTa02-i
+Light mode: ![](https://drive.google.com/open?id=1Qjmep46YpWItpJU8yQImtx28-sQoppm0)
+
+Dark mode: ![](https://drive.google.com/open?id=1huRx7g3ovAZ9CbL9JoyKdWbazBAEdzPJ)
 
 Mobile:
-https://drive.google.com/open?id=1XJlcubMxOsCfN4THox09ZHS8w988OFzY
-
+To be updated..
 
 ### Implementation
 Implementation documentation goes here
