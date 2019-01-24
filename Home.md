@@ -24,9 +24,9 @@ Programming: HTML, CSS
 Designed with Sketch.
 
 Web:
-Light mode: ![](https://drive.google.com/open?id=1Qjmep46YpWItpJU8yQImtx28-sQoppm0)
+Light mode: https://drive.google.com/open?id=1Qjmep46YpWItpJU8yQImtx28-sQoppm0
 
-Dark mode: ![](https://drive.google.com/open?id=1huRx7g3ovAZ9CbL9JoyKdWbazBAEdzPJ)
+Dark mode: https://drive.google.com/open?id=1huRx7g3ovAZ9CbL9JoyKdWbazBAEdzPJ
 
 Mobile:
 To be updated..
