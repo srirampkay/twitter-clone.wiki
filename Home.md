@@ -30,7 +30,10 @@ Light mode: https://drive.google.com/open?id=1Qjmep46YpWItpJU8yQImtx28-sQoppm0
 Dark mode: https://drive.google.com/open?id=1huRx7g3ovAZ9CbL9JoyKdWbazBAEdzPJ
 
 Mobile:
-To be updated..
+
+Light mode: https://drive.google.com/open?id=13WdVviXuRcs_zRZTEOuISdh95bo0o8w8
+
+Dark mode: https://drive.google.com/open?id=1bc73XZLYJ5PSNOGXaw2QEKuKI2eAuMIb
 
 ### Implementation
 Implementation documentation goes here
