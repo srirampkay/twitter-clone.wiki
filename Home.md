@@ -35,5 +35,11 @@ Light mode: https://drive.google.com/open?id=13WdVviXuRcs_zRZTEOuISdh95bo0o8w8
 
 Dark mode: https://drive.google.com/open?id=1bc73XZLYJ5PSNOGXaw2QEKuKI2eAuMIb
 
+### Prototype
+Designed with Principle.
+
+Desktop: https://drive.google.com/open?id=1P62i4liR5x1LNS5Y4YRbruWnfLc_SH3L
+Mobile: https://drive.google.com/open?id=1HWNNL07buJ5DaUZMflEfFMOCwXqw0lse
+
 ### Implementation
 Implementation documentation goes here
